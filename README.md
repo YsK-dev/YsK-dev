@@ -17,6 +17,11 @@ I build practical AI systems in Python, from the model to a tested web applicati
 | [Datathon 2025](https://github.com/YsK-dev/datahon25) | Predicts how much each e-commerce session is worth from user events. | pandas, CatBoost |
 | [ALS recommender](https://github.com/YsK-dev/Bigdata-ALS-Pyspark) | Movie recommendations with collaborative filtering on Spark. | PySpark |
 
+| [Battery storage arbitrage](https://github.com/YsK-dev/battery-arbitrage) | Plans when a grid battery should charge and sell on the German day-ahead power market; each day's plan is fixed before the auction, without knowing that day's prices. The optimiser with a forecast from public data earns 69,600 EUR per MW per year, 93.8% of what perfect knowledge of prices would earn, on 2025-2026 data. | PuLP, scikit-learn |
+| [Turkish electricity regulation assistant](https://github.com/YsK-dev/enerji-mevzuat-rag) | Answers questions about Turkish electricity-market law and cites the article it relies on. Search is built and measured on 30 questions: meaning-based search puts the right article first for 50.0% (63.3% in the top three); writing the answer with a local model is next. | sentence-transformers, BM25 |
+| [Solar panel defect detection](https://github.com/YsK-dev/solar-thermal-defects) | Finds defects in solar panels from infrared images. A small CNN sorts 40 by 24 pixel images into 12 states: on 3,003 test images 81.4% right (macro F1 0.650), 87.8% of defective modules caught with 2.1% false alarms. | PyTorch, scikit-learn |
+| [Wind turbine fault detection](https://github.com/YsK-dev/wind-turbine-fault-detection) | Looks for unusual behaviour in 10-minute sensor data of a wind turbine. Two detectors trained on a year of normal operation, tested on 22 labelled events: during normal operation the normal-behaviour model catches 1 of 12 fault events (15 days ahead) and flags 4 of 10 normal events. | scikit-learn, pandas |
+
 ## Models on Hugging Face
 
 - [TurkWeb-Edu Classifier](https://huggingface.co/YsK-dev/TurkWeb-Edu-Classifier-V5) scores the educational quality (0–5) of Turkish web text. It is a Turkish counterpart of the FineWeb-Edu classifier.
